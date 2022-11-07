@@ -1,4 +1,4 @@
-# Supported features
+# Standard Features
 
 The ODRL standard allows to define policies that have rules, which can be [permission, obligation, or prohibitition](https://www.w3.org/TR/odrl-model/#policy). Currently, ODRL-lib only supports resolution for **pocilies with permissions** following the [ODRL Vocabulary & Expression 2.2](https://www.w3.org/TR/odrl-vocab/)
 
@@ -67,3 +67,6 @@ The ODRL standard allows to define policies that have rules, which can be [permi
 | Right Operands | Implementation status | # |
 |--|--| -- |
 | [policyUsage](https://www.w3.org/TR/odrl-vocab/#term-policyUsage) | unsupported  | &cross; |
+
+
+# Extended Features out of the standard
