@@ -70,3 +70,9 @@ The ODRL standard allows to define policies that have rules, which can be [permi
 
 
 # Extended Features out of the standard
+
+The implementation supports any operator form the GeoSPARQL 1.0 standard [implemented by jena](https://jena.apache.org/documentation/geosparql/index.html)
+
+| Operators | Implementation status | input| output| description |
+|--|--| -- | -- | -- |  -- |
+| [sfContains](https://defs.opengis.net/vocprez/object?uri=http%3A//www.opengis.net/def/function/geosparql/sfContains) | tested  |  two geosparql wktLiterals  | boolean value | this function checks whether the leftOperand is contained in the righOperand | [example](https://github.com/oeg-upm/odrl-lib/blob/main/src/test/resources/policies/geosparql-ex2.json)
