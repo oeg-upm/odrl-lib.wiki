@@ -71,43 +71,43 @@ The ODRL standard allows to define policies that have rules, which can be [permi
 
 # Extended Features out of the standard
 
-The implementation supports any operator form the GeoSPARQL 1.0 standard [implemented by jena](https://jena.apache.org/documentation/geosparql/index.html)
+The implementation supports any operator form the GeoSPARQL 1.0 standard [implemented by jena](https://jena.apache.org/documentation/geosparql/index.html) using the prefix `geof: <http://www.opengis.net/def/function/geosparql/>`
 
 | Operators | Implementation status | input| output| description | examples |
 |--|--|--|--|--|--|
-| [geof:sfContains](https://defs.opengis.net/vocprez/object?uri=http%3A//www.opengis.net/def/function/geosparql/sfContains) | tested  |  two geosparql wktLiterals  | boolean value | this function checks whether the leftOperand is contained in the righOperand | [geof:example](https://github.com/oeg-upm/odrl-lib/blob/main/src/test/resources/policies/geosparql-ex2.json) |
-[geof:boundary](http%3A//www.opengis.net/def/function/geosparql/boundary) | implemented  | | | | |
-[geof:buffer](http%3A//www.opengis.net/def/function/geosparql/buffer)| implemented  | | | | |
-[geof:ehContains](http%3A//www.opengis.net/def/function/geosparql/ehContains)| implemented  | | | | |
-[geof:convexHull](http%3A//www.opengis.net/def/function/geosparql/convexHull)| implemented  | | | | |
-[geof:ehCoveredBy](http%3A//www.opengis.net/def/function/geosparql/ehCoveredBy)| implemented  | | | | |
-[geof:ehCovers](http%3A//www.opengis.net/def/function/geosparql/ehCovers)| implemented  | | | | |
-[geof:sfCrosses](http%3A//www.opengis.net/def/function/geosparql/sfCrosses)| implemented  | | | | |
-[geof:difference](http%3A//www.opengis.net/def/function/geosparql/difference)| implemented  | | | | |
-[geof:rcc8dc](http%3A//www.opengis.net/def/function/geosparql/rcc8dc)| implemented  | | | | |
-[geof:ehDisjoint](http%3A//www.opengis.net/def/function/geosparql/ehDisjoint)| implemented  | | | | |
-[geof:sfDisjoint](http%3A//www.opengis.net/def/function/geosparql/sfDisjoint)| implemented  | | | | |
-[geof:distance](http%3A//www.opengis.net/def/function/geosparql/distance)| implemented  | | | | |
-[geof:envelope](http%3A//www.opengis.net/def/function/geosparql/envelope)| implemented  | | | | |
-[geof:ehEquals](http%3A//www.opengis.net/def/function/geosparql/ehEquals)| implemented  | | | | |
-[geof:rcc8eq](http%3A//www.opengis.net/def/function/geosparql/rcc8eq)| implemented  | | | | |
-[geof:sfEquals](http%3A//www.opengis.net/def/function/geosparql/sfEquals)| implemented  | | | | |
-[geof:rcc8ec](http%3A//www.opengis.net/def/function/geosparql/rcc8ec)| implemented  | | | | |
-[geof:getSRID](http%3A//www.opengis.net/def/function/geosparql/getSRID)| implemented  | | | | |
-[geof:ehInside](http%3A//www.opengis.net/def/function/geosparql/ehInside)| implemented  | | | | |
-[geof:intersection](http%3A//www.opengis.net/def/function/geosparql/intersection)| implemented  | | | | |
-[geof:sfIntersects](http%3A//www.opengis.net/def/function/geosparql/sfIntersects)| implemented  | | | | |
-[geof:ehMeet](http%3A//www.opengis.net/def/function/geosparql/ehMeet)| implemented  | | | | |
-[geof:rcc8ntpp](http%3A//www.opengis.net/def/function/geosparql/rcc8ntpp)| implemented  | | | | |
-[geof:rcc8ntppi](http%3A//www.opengis.net/def/function/geosparql/rcc8ntppi)| implemented  | | | | |
-[geof:ehOverlap](http%3A//www.opengis.net/def/function/geosparql/ehOverlap)| implemented  | | | | |
-[geof:sfOverlaps](http%3A//www.opengis.net/def/function/geosparql/sfOverlaps)| implemented  | | | | |
-[geof:rcc8po](http%3A//www.opengis.net/def/function/geosparql/rcc8po)| implemented  | | | | |
-[geof:relate](http%3A//www.opengis.net/def/function/geosparql/relate)| implemented  | | | | |
-[geof:symDifference](http%3A//www.opengis.net/def/function/geosparql/symDifference)| implemented  | | | | |
-[geof:rcc8tpp](http%3A//www.opengis.net/def/function/geosparql/rcc8tpp)| implemented  | | | | |
-[geof:rcc8tppi](http%3A//www.opengis.net/def/function/geosparql/rcc8tppi)| implemented  | | | | |
-[geof:sfTouches](http%3A//www.opengis.net/def/function/geosparql/sfTouches)| implemented  | | | | |
-[geof:union](http%3A//www.opengis.net/def/function/geosparql/union)| implemented  | | | | |
-[geof:sfWithin](http%3A//www.opengis.net/def/function/geosparql/sfWithin)| implemented  | | | | |
-[geof:asGeoJSON](http%3A//www.opengis.net/def/function/geosparql/asGeoJSON)| implemented  | | | | |
+| [geof:sfContains](https://defs.opengis.net/vocprez/object?uri=http://www.opengis.net/def/function/geosparql/sfContains) | tested  |  two geosparql wktLiterals  | boolean value | this function checks whether the leftOperand is contained in the righOperand | [geof:example](https://github.com/oeg-upm/odrl-lib/blob/main/src/test/resources/policies/geosparql-ex2.json) |
+[geof:boundary](http://www.opengis.net/def/function/geosparql/boundary) | implemented  | | | | |
+[geof:buffer](http://www.opengis.net/def/function/geosparql/buffer)| implemented  | | | | |
+[geof:ehContains](http://www.opengis.net/def/function/geosparql/ehContains)| implemented  | | | | |
+[geof:convexHull](http://www.opengis.net/def/function/geosparql/convexHull)| implemented  | | | | |
+[geof:ehCoveredBy](http://www.opengis.net/def/function/geosparql/ehCoveredBy)| implemented  | | | | |
+[geof:ehCovers](http://www.opengis.net/def/function/geosparql/ehCovers)| implemented  | | | | |
+[geof:sfCrosses](http://www.opengis.net/def/function/geosparql/sfCrosses)| implemented  | | | | |
+[geof:difference](http://www.opengis.net/def/function/geosparql/difference)| implemented  | | | | |
+[geof:rcc8dc](http://www.opengis.net/def/function/geosparql/rcc8dc)| implemented  | | | | |
+[geof:ehDisjoint](http://www.opengis.net/def/function/geosparql/ehDisjoint)| implemented  | | | | |
+[geof:sfDisjoint](http://www.opengis.net/def/function/geosparql/sfDisjoint)| implemented  | | | | |
+[geof:distance](http://www.opengis.net/def/function/geosparql/distance)| implemented  | | | | |
+[geof:envelope](http://www.opengis.net/def/function/geosparql/envelope)| implemented  | | | | |
+[geof:ehEquals](http://www.opengis.net/def/function/geosparql/ehEquals)| implemented  | | | | |
+[geof:rcc8eq](http://www.opengis.net/def/function/geosparql/rcc8eq)| implemented  | | | | |
+[geof:sfEquals](http://www.opengis.net/def/function/geosparql/sfEquals)| implemented  | | | | |
+[geof:rcc8ec](http://www.opengis.net/def/function/geosparql/rcc8ec)| implemented  | | | | |
+[geof:getSRID](http://www.opengis.net/def/function/geosparql/getSRID)| implemented  | | | | |
+[geof:ehInside](http://www.opengis.net/def/function/geosparql/ehInside)| implemented  | | | | |
+[geof:intersection](http://www.opengis.net/def/function/geosparql/intersection)| implemented  | | | | |
+[geof:sfIntersects](http://www.opengis.net/def/function/geosparql/sfIntersects)| implemented  | | | | |
+[geof:ehMeet](http://www.opengis.net/def/function/geosparql/ehMeet)| implemented  | | | | |
+[geof:rcc8ntpp](http://www.opengis.net/def/function/geosparql/rcc8ntpp)| implemented  | | | | |
+[geof:rcc8ntppi](http://www.opengis.net/def/function/geosparql/rcc8ntppi)| implemented  | | | | |
+[geof:ehOverlap](http://www.opengis.net/def/function/geosparql/ehOverlap)| implemented  | | | | |
+[geof:sfOverlaps](http://www.opengis.net/def/function/geosparql/sfOverlaps)| implemented  | | | | |
+[geof:rcc8po](http://www.opengis.net/def/function/geosparql/rcc8po)| implemented  | | | | |
+[geof:relate](http://www.opengis.net/def/function/geosparql/relate)| implemented  | | | | |
+[geof:symDifference](http://www.opengis.net/def/function/geosparql/symDifference)| implemented  | | | | |
+[geof:rcc8tpp](http://www.opengis.net/def/function/geosparql/rcc8tpp)| implemented  | | | | |
+[geof:rcc8tppi](http://www.opengis.net/def/function/geosparql/rcc8tppi)| implemented  | | | | |
+[geof:sfTouches](http://www.opengis.net/def/function/geosparql/sfTouches)| implemented  | | | | |
+[geof:union](http://www.opengis.net/def/function/geosparql/union)| implemented  | | | | |
+[geof:sfWithin](http://www.opengis.net/def/function/geosparql/sfWithin)| implemented  | | | | |
+[geof:asGeoJSON](http://www.opengis.net/def/function/geosparql/asGeoJSON)| implemented  | | | | |
