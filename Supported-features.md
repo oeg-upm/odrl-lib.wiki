@@ -71,7 +71,12 @@ The ODRL standard allows to define policies that have rules, which can be [permi
 
 # Extended Features out of the standard
 
-The implementation supports any operator form the GeoSPARQL 1.0 standard [implemented by jena](https://jena.apache.org/documentation/geosparql/index.html) using the prefix `geof: <http://www.opengis.net/def/function/geosparql/>`
+### Geosparql and spatial
+
+The implementation supports any operator form the GeoSPARQL 1.0 standard [implemented by jena](https://jena.apache.org/documentation/geosparql/index.html) using the prefixes:
+   * geof: <http://www.opengis.net/def/function/geosparql/>
+   * spatial: <http://jena.apache.org/spatial#>
+   * spatialF: <http://jena.apache.org/function/spatial#>
 
 | Operators | Implementation status | input| output| description | examples |
 |--|--|--|--|--|--|
@@ -111,3 +116,35 @@ The implementation supports any operator form the GeoSPARQL 1.0 standard [implem
 [geof:union](http://www.opengis.net/def/function/geosparql/union)| implemented  | | | | |
 [geof:sfWithin](http://www.opengis.net/def/function/geosparql/sfWithin)| implemented  | | | | |
 [geof:asGeoJSON](http://www.opengis.net/def/function/geosparql/asGeoJSON)| implemented  | | | | |
+spatialF:convertLatLon | implemented  | | | | |
+spatialF:convertLatLonBox | implemented  | | | | |
+spatialF:equals | implemented  | | | | |
+spatialF:nearby | implemented  | | | | |
+spatialF:withinCircle | implemented  | | | | |
+spatialF:angle | implemented  | | | | |
+spatialF:angleDeg | implemented  | | | | |
+spatialF:distance | implemented  | | | | |
+spatialF:azimuth | implemented  | | | | |
+spatialF:azimuthDeg | implemented  | | | | |
+spatialF:greatCircle | implemented  | | | | |
+spatialF:greatCircleGeom | implemented  | | | | |
+spatialF:transform | implemented  | | | | |
+spatialF:transformDatatype | implemented  | | | | |
+spatialF:transformSRS | implemented  | | | | |
+spatial:equals not supported | implemented  | | | | |
+spatial:intersectBox | implemented  | | | | |
+spatial:intersectBoxGeom | implemented  | | | | |
+spatial:withinBox | implemented  | | | | |
+spatial:withinBoxGeom | implemented  | | | | |
+spatial:nearby | implemented  | | | | |
+spatial:nearbyGeom | implemented  | | | | |
+spatial:withinCircle | implemented  | | | | |
+spatial:withinCircleGeom | implemented  | | | | |
+spatial:north | implemented  | | | | |
+spatial:northGeom | implemented  | | | | |
+spatial:south | implemented  | | | | |
+spatial:southGeom | implemented  | | | | |
+spatial:east | implemented  | | | | |
+spatial:eastGeom | implemented  | | | | |
+spatial:west | implemented  | | | | |
+spatial:westGeom | implemented  | | | | |
