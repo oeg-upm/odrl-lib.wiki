@@ -78,6 +78,8 @@ The implementation supports any operator form the GeoSPARQL 1.0 standard [implem
    * spatial: <http://jena.apache.org/spatial#>
    * spatialF: <http://jena.apache.org/function/spatial#>
 
+As a supplementary tool for defining points and polygons, we recommend to use [wktmap](https://wktmap.com/)
+
 | Operators | Implementation status | input| output| description | examples |
 |--|--|--|--|--|--|
 | [geof:sfContains](https://defs.opengis.net/vocprez/object?uri=http://www.opengis.net/def/function/geosparql/sfContains) | tested  |  two geosparql wktLiterals  | boolean value | this function checks whether the leftOperand is contained in the righOperand | [geof:example](https://github.com/oeg-upm/odrl-lib/blob/main/src/test/resources/policies/geosparql-ex2.json) |
